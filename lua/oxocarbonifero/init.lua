@@ -10,7 +10,7 @@ local highlights = {
     ["Operator"]     = { fg = palette.base10 },
     ["Constant"]     = { fg = palette.base15 },
     ["@Variable"]    = { fg = palette.base05 },
-    ["Identifier"]   = { fg = palette.base12 },
+    ["Identifier"]   = { fg = palette.base09 },
     ["LineNr"]       = { fg = palette.base02 },
     ["CursorLineNr"] = { fg = palette.base08 },
     ["CursorLine"]   = { bg = palette.base01 },
