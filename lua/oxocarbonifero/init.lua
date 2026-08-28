@@ -8,7 +8,7 @@ local highlights = {
     ["Delimiter"]    = { fg = palette.base08 },
     ["String"]       = { fg = palette.base14 },
     ["Operator"]     = { fg = palette.base10 },
-    ["Constant"]     = { fg = palette.base15 },
+    ["Constant"]     = { fg = palette.base07 },
     ["@Variable"]    = { fg = palette.base05 },
     ["Identifier"]   = { fg = palette.base09 },
     ["LineNr"]       = { fg = palette.base02 },
@@ -20,6 +20,7 @@ local highlights = {
     ["StatusLineNC"] = { bg = palette.base00 },
     ["Comment"]      = { fg = palette.base03, italic = true },
     ["Title"]        = { fg = palette.base08 },
+    ["Search"]       = { fg = palette.base02 },
 
     -- lsp
     ["DiagnosticSignError"]        = { fg = palette.base10 },
