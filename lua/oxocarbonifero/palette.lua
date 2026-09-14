@@ -10,11 +10,10 @@ local palette = {
     base08 = "#3ddbd9",
     base09 = "#ff7eb6",
     base10 = "#ee5396",
-    base11 = "#82A9F5",
-    base12 = "#ff7eb6",
-    base13 = "#42be65",
-    base14 = "#be95ff",
-    base15 = "#82cfff",
+    base11 = "#749AE8",
+    base12 = "#42be65",
+    base13 = "#be95ff",
+    base14 = "#82cfff",
 }
 
 return palette
